@@ -1,0 +1,5 @@
+model,comparison,historical_labels,status,noise_disagreements,discordant_pairs,all_pairs,ARI_all,ARI_common_nonnoise
+DBSCAN,fixed_original_spec,False,MATCH,0,0,861,1.0,1.0
+DBSCAN,alternative_rerun,False,MATCH,0,0,861,1.0,1.0
+HDBSCAN,fixed_original_spec,False,MATCH,0,0,861,1.0,1.0
+HDBSCAN,alternative_rerun,False,MATCH,0,0,861,1.0,1.0

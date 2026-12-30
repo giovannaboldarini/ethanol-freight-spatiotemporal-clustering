@@ -1,0 +1,4 @@
+experiment,n_init,repetitions,ARI_mean,ARI_min,ARI_pairwise_mean,high_Jaccard_min,high_Jaccard_median,high_exact
+seeds_0_19,5,20,0.9017696956688231,0.5195045637161424,0.8588902583459763,0.4,1.0,19
+drop_one_quarter,3,23,0.9854612793286184,0.8328047122791119,,1.0,1.0,23
+drop_one_route,3,42,0.8506240619700152,0.6802174426849444,,1.0,1.0,42

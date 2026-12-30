@@ -1,25 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the associated manuscript/article."
-title: "Analytical code for spatiotemporal clustering of Brazilian ethanol road-freight prices"
+message: "If you use these materials, please cite the associated article and this repository."
+title: "Unsupervised Learning for Spatiotemporal Pattern Discovery in Brazilian Ethanol Road-Freight Prices and Implications for Sustainable Logistics"
 type: software
 authors:
-  - family-names: "Boldarini"
-    given-names: "Giovanna Nanzeri"
-  - family-names: "Tosi"
-    given-names: "Sarah Barbosa"
-  - family-names: "da Silva"
-    given-names: "Roberto Fray"
-  - family-names: "Péra"
-    given-names: "Thiago Guilherme"
-  - family-names: "de Souza Lima"
-    given-names: "Roberto Arruda"
-version: 1.0.0
-date-released: 2026-11-03
-keywords:
-  - ethanol
-  - road freight
-  - sustainable logistics
-  - time-series clustering
-  - DTW
-  - spatial analysis
-  - Brazil
+  - family-names: Boldarini
+    given-names: Giovanna Nanzeri
+  - family-names: Tosi
+    given-names: Sarah Barbosa
+  - family-names: da Silva
+    given-names: Roberto Fray
+  - family-names: Péra
+    given-names: Thiago Guilherme
+  - family-names: de Souza Lima
+    given-names: Roberto Arruda
+version: "1.1.0"
+repository-code: "https://github.com/giovannaboldarini/ethanol-freight-spatiotemporal-clustering"

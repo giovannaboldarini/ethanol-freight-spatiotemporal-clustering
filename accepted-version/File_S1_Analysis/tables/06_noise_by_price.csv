@@ -1,0 +1,7 @@
+method,price_rank,reference_n,noise,assigned
+DBSCAN,1,30,3,27
+DBSCAN,2,8,2,6
+DBSCAN,3,4,4,0
+HDBSCAN,1,30,2,28
+HDBSCAN,2,8,1,7
+HDBSCAN,3,4,4,0

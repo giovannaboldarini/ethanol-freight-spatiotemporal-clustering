@@ -1,0 +1,19 @@
+File S2 | Search strategy and recorded study selection
+Sustainability | sustainability-4709183
+Unsupervised Learning for Spatiotemporal Pattern Discovery in Brazilian Ethanol Road-Freight Prices and Implications for Sustainable Logistics
+
+Search date | 14 October 2026
+Databases | Scopus, Web of Science and SciELO
+Related material | Section 2, Table 1, Tables A1–A3, and Appendices A and B
+
+The search began with ethanol logistics and agricultural freight. A methods block captured spatial and temporal clustering applications that might transfer to agribusiness logistics. A narrower intersection combined transport, ethanol and clustering concepts. Additional searches covered network optimization and the Brazilian setting. These were overlapping searches. Counts in successive rows cannot be subtracted to calculate exclusions. Syntax, fields and filters differ across platforms.
+
+Table_S1_Exact_Search_Queries.csv preserves the 15 search strings, database-specific filters and raw counts. Table_S2_Thematic_Narrowing.csv groups the searches by purpose. A dash means the query was not run. A zero is a recorded result. The broad clustering block returned 4532, 2972 and 168 hits in the three databases, respectively. The focused intersection returned 284, 243 and zero.
+
+Table_S3_PRISMA_Recorded_Flow.csv gives the aggregate flow organized using PRISMA 2020 (Page et al., https://doi.org/10.1136/bmj.n71). There were 6255 Scopus hits, 4234 Web of Science hits and 302 SciELO hits. Of the 10,791 raw hits, 10,704 were consolidated or set aside because of overlap, duplicates or preliminary relevance. Separate counts for these reasons are unavailable. The authors screened 87 titles and abstracts and excluded 59. All 28 remaining reports were assessed in full. Four lacked a freight or logistics outcome, two lacked a relevant data-driven or spatiotemporal contribution and two had limited transferability. The qualitative synthesis includes 20 studies.
+
+Table_S4_Included_Studies.csv relates Table 1 to the numbered references. Foundational methods cited elsewhere are outside the 20-study synthesis. The aggregate search log cannot reconstruct individual exclusion decisions. Screening was author-led without formal duplicate assessment. No third-party database exports or abstracts are distributed.
+
+CSV files use UTF-8 and comma delimiters. Software that converts query strings automatically should import the query field as text.
+
+The asterisk (*) is a truncation wildcard. Spaces around operators and delimiters may be typeset differently in the article; the original query strings and database-specific filters are preserved in Table_S1_Exact_Search_Queries.csv. The files named Table_S1 through Table_S4 are internal tables of File S2 (not independent supplementary files). The 20 bibliographic entries use the final article’s reference numbering.

@@ -1,15 +1,55 @@
-# File Manifest
-SHA-256 checksums for the public repository package.
-- `.gitignore` — `cb76adc488a16a181d4c1dc7b8caae85fe58fe2782362df4472f43964a8c3fec`
-- `CITATION.cff` — `dee1ed53e8c58e217df4043bdcbf0a9a8a9186150b64d4dcb8016f50ae8de75f`
-- `README.md` — `b15f50381a1e6400dbbd5f1b62ad7a0e7a888a87c5b9663cc9b011259d01bf4b`
-- `data/README.md` — `906e0d975e09e394cb260c516b30e0c0078dd0e189448d1a1d0806b1fdc0b8a6`
-- `docs/REPRODUCIBILITY_NOTES.md` — `48ebbc963a76622943e4ab056785d5388e38ad79c93c1e5330bb7c226ba8e35e`
-- `notebooks/00_Reproducibility_and_Run_Order.ipynb` — `510d4038ad54bc2678a9b000e2adc0be06512f28808c6e47e235a99500e7e3b1`
-- `notebooks/01_Exploratory_Analysis_External_Variables.ipynb` — `74d432e9b8aa3c25379cb49c57e13c2b99cf19665cb4f5e4cde14f3523898da8`
-- `notebooks/02_Monthly_Spatial_Clustering_Analysis.ipynb` — `50564a7e19e312e643622fece37b149763f57511f11fee6e312c307ae27446ab`
-- `notebooks/03_Quarterly_Spatial_Clustering_Analysis.ipynb` — `c57c7a5e524da886bb9dc8b4dd1d75358dae7c6681087e8013c2f712dd17f455`
-- `notebooks/04_Semiannual_Spatial_Clustering_Analysis.ipynb` — `f689508a746c364dee85fffac8712a67261099117abfbd052615756dd3e02273`
-- `notebooks/05_Annual_Spatial_Clustering_Analysis.ipynb` — `98422fbcaa76cf80ca911a8a84a80b4643a995e0c689f974b9c7be284221b504`
-- `notebooks/06_Cross_Scenario_Model_Comparison.ipynb` — `2e23186da00d05e397cf34eced6207be202f9b9090d90cf734fc291a84c251a2`
-- `requirements.txt` — `0f7c1f93f4a10f48a128d38cff348a1615048a0aedddd6cd789b8e84c01fe9dd`
+# Manifest — accepted-version update
+
+SHA-256 checksums of the files added or replaced by this update. Unchanged root notebooks, data documentation, and root requirements are outside this manifest. The manifest itself is excluded.
+
+| Path | SHA-256 |
+| --- | --- |
+| `CITATION.cff` | `3e80b5ba0b6d730ba91d2a6674762777e17022da98e4068bc8ff86ea283b004e` |
+| `README.md` | `3844edcb45ac0aad83252b5fe678456d6963f4a55d0da819923bdc0510706f5b` |
+| `REPRODUCIBILITY_NOTES.md` | `05b21961b729d9016af6c890c962eba4022e8b0322180de6034c88a9c5205c6b` |
+| `accepted-version/File_S1_Analysis/README.md` | `e16f24ef0bcbc20b0615180cb68d7ff8ce3eb9bd5360faa655fccafc12997b8b` |
+| `accepted-version/File_S1_Analysis/Reproduce.ipynb` | `7c6af9e9202a5c22bc965eb3e32f221c67dfb474aed9b46ec1ffc1bbec95cc40` |
+| `accepted-version/File_S1_Analysis/archive/tab4.csv` | `e939ad137afc285d6b9ef13cc47fc11fe30f89fd5efaf2575520adf8bf1252d1` |
+| `accepted-version/File_S1_Analysis/archive/tab5.csv` | `fb184ebcb185805a3ceb315405d7b9c02cd09c8fcc4058742ae4b22ddc2062ed` |
+| `accepted-version/File_S1_Analysis/code/analysis.py` | `a9e0fdd5bf10f38ee7061811a2bc21a3fc7df0f834a5ccf5a837d60e25438c3f` |
+| `accepted-version/File_S1_Analysis/code/check_public.py` | `2577542dbe0fbb16c96a72011469538a34effd5780a66ed16bff20895f8c99df` |
+| `accepted-version/File_S1_Analysis/code/figure5.py` | `20c0082d6398478918fa5b1bf56acc38d2efc596a7f4746e8e9f666a749d1f5d` |
+| `accepted-version/File_S1_Analysis/requirements.txt` | `7aba32a70f715a5ab4aad43e78fcb62a1915d2933601e26bf8d907b9c3e6d57f` |
+| `accepted-version/File_S1_Analysis/requirements_comparison.txt` | `57db88d90e6beb33c25e7986eebb5375ea96248ac08b14a04154689fe30a5f37` |
+| `accepted-version/File_S1_Analysis/tables/00_IPCA.csv` | `17849535f11a601b19f88a7673ea077d0cd7b6c47f50846330ef97b432882318` |
+| `accepted-version/File_S1_Analysis/tables/00_environment.csv` | `551ca69d3b856149329f059a939c59d71f6cffb1df6c7d99272f9ed22a0483a3` |
+| `accepted-version/File_S1_Analysis/tables/01_selection.csv` | `41089e19220a0a07c882b424bfbca6b2accdca49c192d2f28b42a32b9e7e1111` |
+| `accepted-version/File_S1_Analysis/tables/02_Mann_Whitney.csv` | `eff685bd207030ac8112d224f7f21e169fb2cc809d2c303c76dce9c99f8e2f7a` |
+| `accepted-version/File_S1_Analysis/tables/03_information.csv` | `4f41d87f21419e901a7371d603d16fa7dbf27a23d8e10de189eb95a03a2cbb6c` |
+| `accepted-version/File_S1_Analysis/tables/03_information_by_quarter.csv` | `2903663abc0c47c5871421072744d1244a0c921e003dbfc3c1e4143231beb00a` |
+| `accepted-version/File_S1_Analysis/tables/04_geometry.csv` | `f2a1cfce921d0cad6403509be553f98122f9a6a41b659a0c0ec2024808f40884` |
+| `accepted-version/File_S1_Analysis/tables/04_k2_k3.csv` | `7995c898b3f8d682dc422f32c284b1497c97a570049e553260bb84457988534b` |
+| `accepted-version/File_S1_Analysis/tables/04_zero_radius_audit.csv` | `13337ca159b16903c4d74cf5a97ee1134816db938b570b0613d035be186d3759` |
+| `accepted-version/File_S1_Analysis/tables/04_zero_radius_transition.csv` | `9a84b31f3757950b8f39d2a1b49e512c5f563be8d7366bbba4192cba626b4899` |
+| `accepted-version/File_S1_Analysis/tables/05_density_selected.csv` | `1bd811699010bf1fc58b3352d3e70ed5b0723587c0465dcac58109dea7cad47e` |
+| `accepted-version/File_S1_Analysis/tables/05_density_valid_grid.csv` | `64deef0a61ab0d74aae3d7c15c93bae851dc1731874f0039cfdec97c0a5ec1bf` |
+| `accepted-version/File_S1_Analysis/tables/06_density_comparison.csv` | `38f918479a35228d1c2373104284b4dc5ce5ff50d6c06bb894a6921d7224e9c6` |
+| `accepted-version/File_S1_Analysis/tables/06_noise_by_price.csv` | `817ca061a91ae749590120312e32355fbbfbe26dd53b3b035d1472194d0d404c` |
+| `accepted-version/File_S1_Analysis/tables/07_figure5.csv` | `809dc8794e6357195f2e6a948f374d32ee6976ffee8f5490e6cc8d9648057731` |
+| `accepted-version/File_S1_Analysis/tables/07_profiles.csv` | `4210667b82790ed82e3444fd1acd9d44852904d03b51c4275fbd8cb31c343d7e` |
+| `accepted-version/File_S1_Analysis/tables/08_sensitivity.csv` | `555062c08caa46ab404b0292b07b2e549ef51548de2f55a58eb429703e2d8e11` |
+| `accepted-version/File_S1_Analysis/tables/09_stability.csv` | `3950b96c159b7493021c5a862113bb3d8a3fc68010f4bb27fed13ce84af8ea75` |
+| `accepted-version/File_S1_Analysis/tables/10_Spearman_from_archive.csv` | `271b2ad761f91b226d038d0b9820ccdb1ed4ee531de1fccdb406097318fa63be` |
+| `accepted-version/File_S1_Analysis/tables/10_table4_from_archive.csv` | `a5883d42654adcc586ad6a4d1047f3f76f3ca095cd68ac9a216f1f3c57e8272f` |
+| `accepted-version/File_S1_Analysis/tables/11_C1_scales.csv` | `aba8031e7b6ae5c8071a87e9757ec922e1cea321ce47cab9473eba820b768898` |
+| `accepted-version/File_S1_Analysis/tables/11_C1_table4.csv` | `9af882f90b9a211c94ac0c8f7a17c34fab51ca298d7e5c1a90257a6d0a593659` |
+| `accepted-version/File_S1_Analysis/tables/11_monthly_pooled.csv` | `7d5a6bea785116bbd6ec049e1d8213cc3add9dc4e8aaf345b44aebbcebf8528b` |
+| `accepted-version/File_S1_Analysis/versions/00_environment.csv` | `e7ca60812bc04291302b1fa073546d440db0a12052f1c1b11b1791bfb8d88e42` |
+| `accepted-version/File_S1_Analysis/versions/04_geometry.csv` | `c7c80c403cbc7c475838b41d96267f28eb833203dc6225cb7e3c95320904a1e5` |
+| `accepted-version/File_S1_Analysis/versions/04_k2_k3.csv` | `7995c898b3f8d682dc422f32c284b1497c97a570049e553260bb84457988534b` |
+| `accepted-version/File_S1_Analysis/versions/04_zero_radius_audit.csv` | `7892be7e0ec7dc8bd43a0dbaedde2281c52e95bcaf412737dd32002520d609ed` |
+| `accepted-version/File_S1_Analysis/versions/04_zero_radius_transition.csv` | `9938b5f5d169f80fc27e8cbe90a55d1f067d19ea2ecf922606b1182e6e2f1dad` |
+| `accepted-version/File_S1_Analysis/versions/08_sensitivity.csv` | `adbbc4fd16a7f20b38bc6153f1b06f1ecada34ba62bf5a14b765d629f4b4ed21` |
+| `accepted-version/File_S1_Analysis/versions/colab_environment.csv` | `28ae7f6d8ffb271973187e37b0889d58738def21f8dd4dad0f453f097b9d4ca0` |
+| `accepted-version/File_S1_Analysis/versions/controlled_comparison.csv` | `7a631528b73c4c03bb2b5cf0dd083272960d427f8d10a9996d406527aed6af8d` |
+| `accepted-version/File_S1_Analysis/versions/software_inventory.csv` | `191bf442bebf3d4a9c24006afd61e9da23f835103356e1635f91b9accec43a31` |
+| `accepted-version/File_S2_Systematic_Review/Search_Protocol.txt` | `37eb9600de3b7314ae78ac64507f66cacd0c79595dc10e807525f8ecede0f7f3` |
+| `accepted-version/File_S2_Systematic_Review/Table_S1_Exact_Search_Queries.csv` | `13780e56273a49b7e9bab2a25fd51048129acab8ded47feb35cf0ac5306e4f3c` |
+| `accepted-version/File_S2_Systematic_Review/Table_S2_Thematic_Narrowing.csv` | `c098d9efe8f5e968b935e57c1cbc36de1a2709272187a4eebdc21d60ea3398d9` |
+| `accepted-version/File_S2_Systematic_Review/Table_S3_PRISMA_Recorded_Flow.csv` | `af294315dcbe92e82cb601f243e579c8288dd1a2ec32672a6a317e214b6aabc1` |
+| `accepted-version/File_S2_Systematic_Review/Table_S4_Included_Studies.csv` | `05bfccebffe953b7aa96c8e693023c15b2e7066059071b077c9cafabac5cc504` |
